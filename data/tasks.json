@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Download File", "duration": 1000 },
+  { "id": 2, "name": "Process Data", "duration": 1500 },
+  { "id": 3, "name": "Save Results", "duration": 1000 }
+]
